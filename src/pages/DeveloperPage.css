@@ -1,0 +1,64 @@
+.dev-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+.dev-page-header {
+  background: #0b1f4d;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+.dev-back-link {
+  display: inline-block;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+.dev-page-header h1 {
+  font-size: 26px;
+  color: #ffd166;
+}
+.dev-hero-tag {
+  font-size: 13px;
+  color: #ddd;
+  margin-top: 6px;
+}
+.dev-page-content {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+.dev-bio-section, .dev-press-section, .dev-contact-section {
+  background: white;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.dev-bio-section h2, .dev-press-section h2, .dev-contact-section h2 {
+  color: #0b1f4d;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+.dev-press-link {
+  display: inline-block;
+  background: #0b1f4d;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.dev-contact-links {
+  display: flex;
+  gap: 12px;
+}
+.dev-contact-links a {
+  background: #f0f0f0;
+  color: #0b1f4d;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+}

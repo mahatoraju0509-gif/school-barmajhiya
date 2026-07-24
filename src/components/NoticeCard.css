@@ -1,0 +1,27 @@
+.notice-card {
+  background: white;
+  border-left: 4px solid #0b1f4d;
+  padding: 14px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.notice-card h3 {
+  color: #0b1f4d;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.notice-card p {
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+.notice-card a {
+  display: inline-block;
+  background: #0b1f4d;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 12px;
+}

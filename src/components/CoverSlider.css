@@ -1,0 +1,81 @@
+.cover-slider {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 380px;
+  overflow: hidden;
+}
+.cover-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cover-slide.active {
+  opacity: 1;
+}
+.cover-placeholder-label {
+  color: rgba(255,255,255,0.35);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 2px dashed rgba(255,255,255,0.25);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+.cover-dots {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+.cover-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  cursor: pointer;
+}
+.cover-dot.active {
+  background: #ffd166;
+  width: 26px;
+  border-radius: 6px;
+}
+@media (max-width: 600px) {
+  .cover-slider {
+    height: 40vh;
+    min-height: 260px;
+  }
+  .cover-placeholder-label {
+    font-size: 13px;
+    padding: 12px 20px;
+  }
+}
+.cover-placeholder-label {
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(255,255,255,0.03),
+    rgba(255,255,255,0.03) 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+.cover-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11,31,77,0.2), rgba(11,31,77,0.55));
+}
+
+.cover-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11,31,77,0.2), rgba(11,31,77,0.55));
+}

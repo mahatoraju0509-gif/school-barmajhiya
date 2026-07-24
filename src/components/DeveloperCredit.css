@@ -1,0 +1,50 @@
+.dev-credit-section {
+  background: #0b1f4d;
+  padding: 30px 20px;
+}
+.dev-credit-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.dev-credit-photo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffd166;
+}
+.dev-credit-info {
+  text-align: left;
+}
+.dev-credit-label {
+  color: #999;
+  font-size: 11px;
+  margin-bottom: 2px;
+}
+.dev-credit-info h3 {
+  color: #ffd166;
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+.dev-credit-info a {
+  color: #ccc;
+  font-size: 12px;
+  text-decoration: none;
+}
+.dev-credit-info a:hover {
+  color: #ffd166;
+}
+@media (max-width: 500px) {
+  .dev-credit-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .dev-credit-info {
+    text-align: center;
+  }
+}
